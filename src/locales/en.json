@@ -1,0 +1,9 @@
+{
+    "loginTitle": "Log in to Exclusive",
+    "loginSubtitle": "Enter your details below",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "loginButton": "Login",
+    "noAccountText": "Don’t have an account?",
+    "registerLink": "Register"
+}
